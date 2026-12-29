@@ -52,8 +52,8 @@ export interface TechnologyGroup {
 }
 
 export const contactLinks = {
-  email: "mailto:balckyfureu@gmail.com",
-  emailLabel: "balckyfureu@gmail.com",
+  email: "mailto:jaredbautista1610@gmail.com",
+  emailLabel: "jaredbautista1610@gmail.com",
   github: "https://github.com/JaredBautist",
   whatsapp: "https://wa.me/573208091592",
   whatsappLabel: "+57 320 809 1592",
